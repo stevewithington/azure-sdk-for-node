@@ -26,9 +26,9 @@
   "license": "MIT",
   "dependencies": {
     "adal-node": "^0.1.28",
-    "async": "2.6.0",
+    "async": "2.6.4",
     "ms-rest": "^2.3.2",
-    "uuid": "^3.2.1",
+    "uuid": "^14.0.0",
     "request": "^2.88.0"
   },
   "devDependencies": {
