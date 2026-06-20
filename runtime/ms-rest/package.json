@@ -30,7 +30,7 @@
     "request": "^2.88.0",
     "through": "^2.3.8",
     "tunnel": "0.0.5",
-    "uuid": "^3.2.1"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@types/mocha": "^2.2.40",
